@@ -22,7 +22,7 @@ ul{list-style:none;padding:0}
 
 /* Tela de abertura: o nome sobe em duas linhas, depois se afasta e o site aparece */
 .capa{display:none}
-.intro .capa{position:fixed;inset:0;z-index:20;display:grid;place-content:center;background:var(--fundo);text-align:center;font-size:clamp(2.25rem,4.2vw,4.25rem);line-height:1.08;letter-spacing:-.04em;cursor:default}
+.intro .capa{position:fixed;inset:0;z-index:20;display:grid;place-content:center;background:var(--fundo);text-align:center;font-size:clamp(1.625rem,1.5vw,1.95rem);line-height:.98;letter-spacing:-.04em;cursor:default}
 .capa span{display:block;overflow:hidden;padding:0 .06em .04em}
 .capa b{display:block;margin-right:-.04em;font-weight:400;transform:translateY(110%)}
 .toca .capa b{transform:none;transition:transform 1s cubic-bezier(.16,1,.3,1)}
