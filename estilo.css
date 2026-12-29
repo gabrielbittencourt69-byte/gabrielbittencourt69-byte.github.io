@@ -18,7 +18,7 @@ ul{list-style:none;padding:0}
 .pular:focus{left:8px;top:8px}
 
 .topo{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:clamp(16px,2.2vw,32px);min-height:56px;padding:0 var(--m);background:var(--fundo)}
-.topo a{padding:10px 0}
+.topo a{padding:10px 0;white-space:nowrap}
 .topo .marca{font-weight:500;margin-right:auto}
 .topo nav{display:flex;gap:inherit}
 .topo .idioma,.tema{color:var(--cinza)}
@@ -78,11 +78,12 @@ dialog button:hover{background:var(--texto);color:var(--fundo)}
 ::view-transition-group(foto){animation-duration:.45s;animation-timing-function:cubic-bezier(.3,.7,.1,1)}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
 
+@media(min-width:761px) and (max-width:900px){.topo{gap:12px;font-size:.9375rem}}
 @media(max-width:760px){
  html{scroll-padding-top:104px}
  .topo{flex-wrap:wrap;gap:0;padding-top:4px;padding-bottom:4px}
  .tema{margin-left:18px}
- .topo nav{order:3;width:100%;justify-content:space-between;font-size:min(.9375rem,3.8vw)}
+ .topo nav{order:3;width:100%;justify-content:space-between;font-size:min(.9375rem,3.3vw)}
  .titulo{display:block}.titulo p{margin-top:6px}
  .linha{flex-wrap:wrap}.linha a{flex:0 0 100%}
  .linha.tres a:not(:first-child),.linha.quatro a{flex:0 0 calc((100% - var(--v))/2)}
