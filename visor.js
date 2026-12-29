@@ -21,6 +21,15 @@ if(raiz.classList.contains('intro'))(async()=>{
   addEventListener('scroll',agenda,{passive:true});addEventListener('resize',agenda);pinta();
 })();
 
+// Versão clara ou escura: a escolha fica guardada no navegador
+const pintaTema=claro=>{raiz.classList.toggle('claro',claro);document.querySelector('meta[name=theme-color]').content=claro?'#ffffff':'#0d0d0d'};
+document.querySelector('.tema').onclick=()=>{
+  const claro=!raiz.classList.contains('claro');
+  try{localStorage.setItem('tema',claro?'claro':'escuro')}catch(e){}
+  transicao(()=>pintaTema(claro));
+};
+addEventListener('pageshow',e=>{if(e.persisted)try{pintaTema(localStorage.getItem('tema')==='claro')}catch(e){}});
+
 // Visor em tela cheia
 const fotos=[...document.querySelectorAll('.linha a')],visor=document.querySelector('dialog'),
  img=visor.querySelector('img'),conta=visor.querySelector('.conta');let atual=0;
